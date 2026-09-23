@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://danzhouai.cn/sitemap.xml
